@@ -1,18 +1,26 @@
-# RedstoneFlux
+# CraftFlux
 
-**RedstoneFlux** is a modern fork of [EnergyLib](https://github.com/Traqueur-dev/EnergyLib), rewritten with Kotlin DSLs
-and optimized for performance and developer experience. Designed with simplicity, flexibility, and future-proofing in
-mind, RedstoneFlux provides a universal energy system for Minecraft plugins.
+> [!WARNING]
+> **Work in Progress:** CraftFlux is currently heavily in development and serves as a learning project. If you are looking for a stable, fully working energy library right now, please use **[RedstoneFlux](https://github.com/Jadiefication/RedstoneFlux)** instead!
+
+**CraftFlux** is a modern fork of [RedstoneFlux](https://github.com/Jadiefication/RedstoneFlux) (itself a fork of [EnergyLib](https://github.com/Traqueur-dev/EnergyLib)), built to provide seamless compatibility with **CraftEngine**.
+
+This is my very first project written in **Kotlin**! Because I'm still learning the language, the code might not always follow the most idiomatic or "best practice" patterns, but I'm giving it my best to build a clean, high-performance energy system combined with developer-friendly Kotlin DSLs.
 
 ---
 
 ## ✨ Features
 
-* ⚡ Universal energy system for Bukkit-based Minecraft servers
-* 🚀 Built with Kotlin and DSL-first design
-* 📆 Easy integration with Paper and Folia
-* 🔌 Modular and extensible API
-* 🔍 Emphasis on performance and maintainability
+* ⚡ **Universal Energy System:** Standardized energy handling for Bukkit-based Minecraft servers.
+* 🚀 **Kotlin-First Design:** Utilizing Kotlin DSLs for a clean and intuitive API.
+* 📆 **Paper & Folia Ready:** Full multi-threaded compatibility utilizing FoliaLib.
+* 🔍 **High Performance:** Optimized for efficiency and smooth server operation.
+
+### 🔌 CraftEngine Compatibility Goals
+CraftFlux is specifically designed to bridge the gap between custom energy logic and CraftEngine. My main goals for this integration are:
+1. **Custom Behaviors:** Implementing custom CraftEngine behaviors to easily create functional energy blocks like Consumers, Cables, Generators, and more.
+2. **API Hooks:** Utilizing direct API hooks into CraftEngine to prevent or fix typical bugs and ensure smooth interactions.
+3. **Seamless Workflow:** Making it as frictionless as possible to combine custom items/blocks with a working energy network.
 
 ---
 
@@ -20,60 +28,67 @@ mind, RedstoneFlux provides a universal energy system for Minecraft plugins.
 
 ### Requirements
 
-* Minecraft 1.20.6 or newer (Paper/Folia)
+* Minecraft 1.20.6 or newer (Paper / Folia)
 * Java 17+
 * Gradle or Maven for dependency management
 
 ### Installation
 
-RedstoneFlux is planned to be published on JitPack.
+Add the repository and dependency to your project:
 
-Add the following to your `settings.gradle.kts`:
+In your `settings.gradle.kts`:
 
 ```kotlin
 pluginManagement {
     repositories {
         gradlePluginPortal()
-        maven("https://jitpack.io")
+        maven("[https://jitpack.io](https://jitpack.io)")
     }
 }
+
 ```
 
-And in your `build.gradle.kts`:
+In your `build.gradle.kts`:
 
 ```kotlin
 repositories {
-    maven("https://jitpack.io")
+    maven("[https://jitpack.io](https://jitpack.io)")
 }
 
 dependencies {
-    implementation("com.github.Jadiefication:RedstoneFlux:<version>")
+    implementation("com.github.Jadiefication:CraftFlux:<version>")
 }
+
 ```
 
 ---
 
 ## 🧱 Project Status
 
-This project is under active development. While the core systems are evolving, the latest usage documentation and API references are maintained in the project's [wiki](https://github.com/Jadiefication/RedstoneFlux/wiki).
+This project is under active development. Expect rapid changes, refactoring, and occasional bugs as I learn Kotlin along the way!
 
-For practical examples and guidance, please refer to the wiki, which provides up-to-date instructions and tutorials for working with RedstoneFlux.
+For usage documentation, examples, and API references (once available), check out the project's [wiki](https://www.google.com/search?q=https://github.com/Jadiefication/CraftFlux/wiki).
+
+---
+
+## 📦 Roadmap
+
+* [ ] Project Rename & Version port
+* [ ] Initial CraftEngine integration & custom behaviors (Consumers, Cables, Generators)
+* [ ] CraftEngine API-Hooks for bug fixes and stability
+* [ ] Kotlin DSL refinements and helper functions
+* [ ] Example plugins and comprehensive wiki documentation
 
 ---
 
 ## 💬 Credits
 
-* Forked from [EnergyLib by Traqueur-dev](https://github.com/Traqueur-dev/EnergyLib)
+* Forked from [RedstoneFlux by Jadiefication](https://github.com/Jadiefication/RedstoneFlux)
+* Originally forked from [EnergyLib by Traqueur-dev](https://github.com/Traqueur-dev/EnergyLib)
 * Uses [FoliaLib](https://github.com/TechnicallyCoded/FoliaLib) for Folia support
 
 ---
 
 ## 📄 License
 
-MIT License. See `LICENSE` file for more information.
-
----
-
-## 📦 Roadmap
-
-*
+MIT License. See the `LICENSE` file for more information.
