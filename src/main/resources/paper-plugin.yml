@@ -1,5 +1,5 @@
-name: RedstoneFlux
+name: CraftFlux
 version: '${version}'
-main: io.github.Jadiefication.redstoneflux.RedstoneFlux
+main: space.qouve.craftflux.CraftFlux
 description: 'A library for energy system.'
-api-version: '1.21'
+api-version: '26.3'

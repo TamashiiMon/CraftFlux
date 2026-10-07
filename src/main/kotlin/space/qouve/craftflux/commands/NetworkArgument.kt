@@ -1,0 +1,42 @@
+package space.qouve.craftflux.commands
+
+import fr.traqueur.commands.api.arguments.ArgumentConverter
+import fr.traqueur.commands.api.arguments.TabCompleter
+import space.qouve.craftflux.api.Manager
+import space.qouve.craftflux.api.components.BaseNetwork
+import org.bukkit.command.CommandSender
+import java.util.*
+
+class NetworkArgument(
+    private val manager: Set<Manager<*>>,
+) : ArgumentConverter<BaseNetwork<*>?>,
+    TabCompleter<CommandSender> {
+    override fun apply(s: String): BaseNetwork<*>? {
+        try {
+            val uuid = UUID.fromString(s)
+            var foundNetwork: BaseNetwork<*>? = null
+            this.manager.forEach {
+                val network =
+                    it.networks
+                        .stream()
+                        .filter { network -> network!!.id!! == uuid }
+                        .findFirst()
+                if (network.isPresent) {
+                    foundNetwork = network.get()
+                }
+            }
+            return foundNetwork
+        } catch (e: IllegalArgumentException) {
+            return null
+        }
+    }
+
+    override fun onCompletion(
+        commandSender: CommandSender,
+        args: MutableList<String>,
+    ): MutableList<String> =
+        manager
+            .flatMap { it.networks }
+            .map { it.id.toString() }
+            .toMutableList()
+}
