@@ -67,7 +67,7 @@ dependencies {
 
 This project is under active development. Expect rapid changes, refactoring, and occasional bugs as I learn Kotlin along the way!
 
-For usage documentation, examples, and API references (once available), check out the project's [wiki](https://www.google.com/search?q=https://github.com/Jadiefication/CraftFlux/wiki).
+For usage documentation, examples, and API references (once available), check out the project's [wiki](https://github.com/Jadiefication/RedstoneFlux/wiki).
 
 ---
 
